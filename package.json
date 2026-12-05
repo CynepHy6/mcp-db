@@ -1,6 +1,6 @@
 {
     "name": "@cynephy6/mcp-db",
-    "version": "1.2.0",
+    "version": "1.2.1",
     "description": "MCP server for PostgreSQL and MySQL: prod replicas (database-enforced read-only) and testing stands from local YAML configs",
     "repository": {
         "type": "git",
