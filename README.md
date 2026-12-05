@@ -12,7 +12,7 @@ MCP-сервер (stdio) для PostgreSQL и MySQL в Cursor и Claude Code: pr
   "mcpServers": {
     "db": {
       "command": "npx",
-      "args": ["-y", "github:CynepHy6/mcp-db#semver:^1"],
+      "args": ["-y", "@cynephy6/mcp-db@^1"],
       "env": {
         "MCP_DB_CONFIG": "/absolute/path/to/.db.yaml",
         "MCP_DB_TESTING_CONFIG": "/absolute/path/to/.db-testing.yaml"
@@ -26,9 +26,13 @@ MCP-сервер (stdio) для PostgreSQL и MySQL в Cursor и Claude Code: pr
 
 ### Версия в `args`
 
+`@cynephy6/mcp-db@^1` выбирает версию из npm в пределах v1. Для фиксации используйте `@cynephy6/mcp-db@1.2.0`.
+
+#### Установка из GitHub
+
 | Ref | Пример `args` | Когда использовать |
 |-----|---------------|-------------------|
-| диапазон `v1.x` | `["-y", "github:CynepHy6/mcp-db#semver:^1"]` | по умолчанию; при старте подтягивается максимальный тег `v1.x` |
+| диапазон `v1.x` | `["-y", "github:CynepHy6/mcp-db#semver:^1"]` | при старте подтягивается максимальный тег `v1.x` |
 | конкретный тег | `["-y", "github:CynepHy6/mcp-db#v1.0.0"]` | зафиксировать версию |
 
 Каждый релиз помечен git-тегом `v{version}` (история — [CHANGELOG.md](CHANGELOG.md)). Тег указывает на ветку `dist` с собранным `build/`. Если новый релиз не подтянулся — `npx clear-npx-cache` и reload MCP.
